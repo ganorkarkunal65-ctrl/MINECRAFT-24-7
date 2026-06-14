@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minecraft Hosting</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+
+background:url("https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600") center/cover;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.overlay{
+
+background:rgba(0,0,0,.7);
+padding:50px;
+border-radius:20px;
+text-align:center;
+color:white;
+width:500px;
+
+}
+
+h1{
+
+font-size:45px;
+margin-bottom:20px;
+
+}
+
+p{
+
+margin-bottom:30px;
+
+}
+
+button{
+
+padding:15px 40px;
+font-size:20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+background:#28a745;
+color:white;
+
+}
+
+button:hover{
+
+background:#1f8738;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h1>WELCOME</h1>
+
+<p>Create Your Free Minecraft Server</p>
+
+<button onclick="location.href='login.html'">
+Login
+</button>
+
+</div>
+
+</body>
+</html>
